@@ -1,0 +1,186 @@
+{
+ "id": "naughty",
+ "title": "Naughty List Party",
+ "bpm": 128.3454,
+ "beatsPerBar": 4,
+ "firstBeat": 0.012,
+ "length": 56.0,
+ "stems": {
+  "drums": "naughty.drums.m4a",
+  "bass": "naughty.bass.m4a",
+  "keys": "naughty.keys.m4a",
+  "vocals": "naughty.vocals.m4a"
+ },
+ "lyrics": [
+  {
+   "beat": 12.25,
+   "beats": 7.0,
+   "text": "Hands up if you made the naughty list"
+  },
+  {
+   "beat": 20.25,
+   "beats": 7.0,
+   "text": "Drop it low for the presents that you missed"
+  },
+  {
+   "beat": 28.5,
+   "beats": 7.0,
+   "text": "Jump around, it's the last dance of the year"
+  },
+  {
+   "beat": 36.25,
+   "beats": 7.0,
+   "text": "Freeze right there, the party is here"
+  },
+  {
+   "beat": 44.5,
+   "beats": 7.0,
+   "text": "Spin it round like a wreath on the door"
+  },
+  {
+   "beat": 52.5,
+   "beats": 7.0,
+   "text": "Clap it up, we want more, more, more"
+  },
+  {
+   "beat": 60.5,
+   "beats": 7.0,
+   "text": "Shake it like a snow globe, shake, shake, shake"
+  },
+  {
+   "beat": 68.5,
+   "beats": 7.0,
+   "text": "Jump in the air for goodness sake"
+  },
+  {
+   "beat": 76.5,
+   "beats": 7.0,
+   "text": "Hands up if you made the naughty list"
+  },
+  {
+   "beat": 84.5,
+   "beats": 7.0,
+   "text": "Drop it low for the presents that you missed"
+  },
+  {
+   "beat": 92.5,
+   "beats": 7.0,
+   "text": "Jump around, it's the last dance of the year"
+  },
+  {
+   "beat": 100.5,
+   "beats": 7.0,
+   "text": "Freeze right there, the party is here"
+  },
+  {
+   "beat": 108.5,
+   "beats": 7.0,
+   "text": "Shake it like the tinsel on the tree"
+  },
+  {
+   "beat": 116.5,
+   "beats": 7.0,
+   "text": "Hands up high if you're dancing with me"
+  }
+ ],
+ "cues": [
+  {
+   "beat": 12.25,
+   "beats": 6.0,
+   "move": "handsUp",
+   "say": "Hands UP!",
+   "named": true
+  },
+  {
+   "beat": 20.25,
+   "beats": 6.0,
+   "move": "crouch",
+   "say": "Drop it LOW!",
+   "named": true
+  },
+  {
+   "beat": 28.5,
+   "beats": 6.0,
+   "move": "jump",
+   "say": "JUMP!",
+   "named": true
+  },
+  {
+   "beat": 36.25,
+   "beats": 6.0,
+   "move": "freeze",
+   "say": "FREEZE!",
+   "named": true
+  },
+  {
+   "beat": 44.5,
+   "beats": 6.0,
+   "move": "spin",
+   "say": "SPIN!",
+   "named": true
+  },
+  {
+   "beat": 52.5,
+   "beats": 6.0,
+   "move": "clap",
+   "say": "Clap it UP!",
+   "named": true
+  },
+  {
+   "beat": 60.5,
+   "beats": 6.0,
+   "move": "wiggle",
+   "say": "SHAKE it!",
+   "named": true
+  },
+  {
+   "beat": 68.5,
+   "beats": 6.0,
+   "move": "jump",
+   "say": "JUMP!",
+   "named": true
+  },
+  {
+   "beat": 76.5,
+   "beats": 6.0,
+   "move": "handsUp",
+   "say": "Hands UP!",
+   "named": true
+  },
+  {
+   "beat": 84.5,
+   "beats": 6.0,
+   "move": "crouch",
+   "say": "Drop it LOW!",
+   "named": true
+  },
+  {
+   "beat": 92.5,
+   "beats": 6.0,
+   "move": "jump",
+   "say": "JUMP!",
+   "named": true
+  },
+  {
+   "beat": 100.5,
+   "beats": 6.0,
+   "move": "freeze",
+   "say": "FREEZE!",
+   "named": true
+  },
+  {
+   "beat": 108.5,
+   "beats": 6.0,
+   "move": "wiggle",
+   "say": "SHAKE it!",
+   "named": true
+  },
+  {
+   "beat": 116.5,
+   "beats": 6.0,
+   "move": "handsUp",
+   "say": "Hands UP!",
+   "named": true
+  }
+ ]
+}

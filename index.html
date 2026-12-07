@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self' blob:; connect-src 'self'; img-src 'self' blob: data:; media-src 'self' blob:; style-src 'self' 'unsafe-inline'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0a051a">
+<title>Sleigh My Move: your friends, dancing, for the holidays</title>
+<meta name="description" content="Put your friends' faces on holiday party dancers and make a funny 25-second video. Free, no sign-up, and your photos never leave your phone.">
+<link rel="canonical" href="https://sleigh.skillecta.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sleigh.skillecta.com/">
+<meta property="og:title" content="Sleigh My Move: your friends, dancing, for the holidays">
+<meta property="og:description" content="Put your friends' faces on holiday party dancers and make a funny 25-second video. Free, no sign-up, and your photos never leave your phone.">
+<meta property="og:image" content="https://sleigh.skillecta.com/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Four cartoon dancers in Santa hats and antlers on a neon holiday dance floor, under the words Sleigh My Move">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="css/app.css">
+<link rel="icon" href="data:,">
+</head>
+<body>
+<header class="hero">
+  <p class="kicker">a free holiday thing from <span data-app-name>Steal My Move</span></p>
+  <h1 data-name>Sleigh My Move</h1>
+  <p class="tag">Your friends’ faces. Our holiday dance floor. One very dumb 25-second movie.</p>
+  <p class="trust">Free · no sign-up · your photos never leave your phone</p>
+</header>
+
+<main>
+<section id="cast" class="card">
+  <h2><span class="num">1</span> Cast your friends</h2>
+  <p class="hint">Up to 4 faces. A clear, front-facing photo works best. <strong>Only use photos of people who’d laugh at this.</strong></p>
+  <div class="slots" id="slots"></div>
+  <p class="dev" id="devbar" hidden><button id="devFaces" class="small">Load test faces (dev)</button></p>
+</section>
+
+<section id="move" class="card">
+  <h2><span class="num">2</span> Teach them your move <small>optional</small></h2>
+  <p class="hint">Film 6 seconds of your best move and your friends will copy it. We only use where your joints are: the camera picture is never shown, saved or sent.</p>
+  <div class="row">
+    <button id="teachBtn" class="btn">Teach them my move</button>
+    <span id="moveName" class="pill" hidden></span>
+    <button id="forgetMove" class="small ghost" hidden>Use a classic instead</button>
+  </div>
+</section>
+
+<section id="stories" class="card">
+  <h2><span class="num">3</span> Pick a story</h2>
+  <div class="cards" id="cards"></div>
+</section>
+
+<section id="stage" class="card" hidden>
+  <h2 id="stageTitle">The story</h2>
+  <div class="viewwrap"><canvas id="view" width="540" height="960"></canvas><button id="playBig" class="playbig" aria-label="Play">▶</button></div>
+  <div class="roles" id="roles"></div>
+  <div class="row controls">
+    <button id="play" class="btn ghost">Play</button>
+    <button id="remix" class="btn ghost">Remix</button>
+    <button id="make" class="btn hot">Make my video</button>
+  </div>
+  <div id="progress" class="progress" hidden><div class="bar"><i></i></div><span>Filming… keep this page open</span></div>
+  <div id="result" class="result" hidden>
+    <video id="out" controls playsinline></video>
+    <div class="row">
+      <button id="share" class="btn hot">Share</button>
+      <button id="save" class="btn ghost">Save video</button>
+    </div>
+    <p class="hint" id="resultNote"></p>
+  </div>
+</section>
+
+<section id="privacy" class="card plain">
+  <h2>Your photos stay on your phone</h2>
+  <ul>
+    <li><strong>Everything happens on your device.</strong> Finding faces, animating them, tracking your dance move and making the video all run right here in your browser.</li>
+    <li><strong>No uploads.</strong> Your photos, your camera and your video are never sent anywhere. We don’t have a server that could keep them.</li>
+    <li><strong>No accounts, no tracking.</strong> No sign-up, no analytics, no ads, no cookies, no third-party anything. This page only loads its own files.</li>
+    <li><strong>The camera picture is never used.</strong> When you teach a move, only the positions of 14 joints are read from each frame. The picture isn’t shown, stored or sent.</li>
+    <li><strong>Close the tab and it’s gone.</strong> We keep nothing. The video only exists where you save or share it.</li>
+  </ul>
+  <p class="hint">Be kind: only use photos of people who’d be happy to be in it.</p>
+</section>
+</main>
+
+<footer>
+  <p>Like dancing? <a id="appLink" href="#" rel="noopener">Dance it for real: <span data-app-name>Steal My Move</span></a></p>
+  <p class="small-print">Music: our own songs. Face and pose tracking: MediaPipe, running on your device.</p>
+</footer>
+
+<div id="fit" class="overlay" hidden>
+  <div class="sheet">
+    <h3>We couldn’t find a face in that one</h3>
+    <p class="hint">No worries: drag the photo so the face sits in the oval, and zoom with the slider.</p>
+    <div class="fitbox" id="fitbox"><canvas id="fitCanvas" width="600" height="800"></canvas><div class="oval"></div></div>
+    <input type="range" id="fitZoom" min="0.2" max="4" step="0.01" value="1" aria-label="Zoom">
+    <div class="row"><button id="fitUse" class="btn hot">Use this</button><button id="fitCancel" class="btn ghost">Pick another photo</button></div>
+  </div>
+</div>
+
+<div id="teach" class="overlay" hidden>
+  <div class="sheet">
+    <h3>Teach them your move</h3>
+    <canvas id="teachCanvas" width="480" height="640"></canvas>
+    <p id="teachStatus" class="hint">…</p>
+    <label class="namefield">Name your move <input id="moveNameInput" maxlength="24"></label>
+    <div class="row">
+      <button id="teachGo" class="btn hot">Go! (3-2-1)</button>
+      <button id="teachUse" class="btn hot" hidden>Use this move</button>
+      <button id="teachAgain" class="btn ghost" hidden>Try again</button>
+      <button id="teachCancel" class="btn ghost">Close</button>
+    </div>
+    <p class="tiny">Only your joints are used. The camera picture is never shown, saved or sent.</p>
+  </div>
+</div>
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

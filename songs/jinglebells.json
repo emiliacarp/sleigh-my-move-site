@@ -1,0 +1,141 @@
+{
+ "id": "jinglebells",
+ "title": "Jingle Bells",
+ "bpm": 126.1719,
+ "beatsPerBar": 4,
+ "firstBeat": 0.012,
+ "length": 62.0,
+ "stems": {
+  "drums": "jinglebells.drums.m4a",
+  "bass": "jinglebells.bass.m4a",
+  "keys": "jinglebells.keys.m4a",
+  "vocals": "jinglebells.vocals.m4a"
+ },
+ "lyrics": [
+  {
+   "beat": 7.0,
+   "beats": 7.0,
+   "text": "Dashing through the snow"
+  },
+  {
+   "beat": 15.0,
+   "beats": 7.0,
+   "text": "In a one-horse open sleigh"
+  },
+  {
+   "beat": 23.25,
+   "beats": 7.0,
+   "text": "O'er the fields we go"
+  },
+  {
+   "beat": 31.25,
+   "beats": 7.0,
+   "text": "Laughing all the way"
+  },
+  {
+   "beat": 39.25,
+   "beats": 7.0,
+   "text": "Bells on bobtail ring"
+  },
+  {
+   "beat": 47.25,
+   "beats": 7.0,
+   "text": "Making spirits bright"
+  },
+  {
+   "beat": 55.25,
+   "beats": 7.0,
+   "text": "What fun it is to ride and sing"
+  },
+  {
+   "beat": 63.25,
+   "beats": 7.0,
+   "text": "A sleighing song tonight"
+  },
+  {
+   "beat": 71.25,
+   "beats": 7.0,
+   "text": "Jingle bells, jingle bells, jingle all the way"
+  },
+  {
+   "beat": 79.25,
+   "beats": 7.0,
+   "text": "Oh what fun it is to ride in a one-horse open sleigh"
+  },
+  {
+   "beat": 87.25,
+   "beats": 7.0,
+   "text": "Jingle bells, jingle bells, jingle all the way"
+  },
+  {
+   "beat": 95.25,
+   "beats": 7.0,
+   "text": "Oh what fun it is to ride in a one-horse open sleigh"
+  }
+ ],
+ "cues": [
+  {
+   "beat": 7.0,
+   "beats": 6.0,
+   "move": "wiggle",
+   "say": "Dash! Run in place!",
+   "named": false
+  },
+  {
+   "beat": 23.25,
+   "beats": 6.0,
+   "move": "jump",
+   "say": "Over the fields! JUMP!",
+   "named": false
+  },
+  {
+   "beat": 31.25,
+   "beats": 6.0,
+   "move": "clap",
+   "say": "Ha ha ha! Clap!",
+   "named": false
+  },
+  {
+   "beat": 39.25,
+   "beats": 6.0,
+   "move": "wiggle",
+   "say": "Ring those bells! Shake!",
+   "named": false
+  },
+  {
+   "beat": 55.25,
+   "beats": 6.0,
+   "move": "spin",
+   "say": "Ride and SPIN!",
+   "named": false
+  },
+  {
+   "beat": 71.25,
+   "beats": 6.0,
+   "move": "wiggle",
+   "say": "JINGLE! Shake it!",
+   "named": false
+  },
+  {
+   "beat": 79.25,
+   "beats": 6.0,
+   "move": "handsUp",
+   "say": "Oh what FUN! Hands up!",
+   "named": false
+  },
+  {
+   "beat": 87.25,
+   "beats": 6.0,
+   "move": "jump",
+   "say": "Jingle JUMP!",
+   "named": false
+  },
+  {
+   "beat": 95.25,
+   "beats": 6.0,
+   "move": "freeze",
+   "say": "...open sleigh. FREEZE!",
+   "named": false
+  }
+ ]
+}
